@@ -1,0 +1,17 @@
+# Findings the key scan may skip, each with the reason. Add a new one only with a reason.
+
+# generic-api-key: Placeholder: base64 of the words unseal-key-1/2/3.
+763748e7cdfc98b158aa4f64b33b7ef82b09d463:bootstrap/vault-policies.yaml:generic-api-key:429
+763748e7cdfc98b158aa4f64b33b7ef82b09d463:bootstrap/vault-policies.yaml:generic-api-key:430
+763748e7cdfc98b158aa4f64b33b7ef82b09d463:bootstrap/vault-policies.yaml:generic-api-key:431
+8e8c85864f56094416e777c64819673ffc146ee1:bootstrap/vault-policies.yaml:generic-api-key:429
+8e8c85864f56094416e777c64819673ffc146ee1:bootstrap/vault-policies.yaml:generic-api-key:430
+8e8c85864f56094416e777c64819673ffc146ee1:bootstrap/vault-policies.yaml:generic-api-key:431
+
+# kubernetes-secret-yaml: Placeholder Secret: its values are base64 of the words unseal-key-1/2/3.
+763748e7cdfc98b158aa4f64b33b7ef82b09d463:bootstrap/vault-policies.yaml:kubernetes-secret-yaml:419
+8e8c85864f56094416e777c64819673ffc146ee1:bootstrap/vault-policies.yaml:kubernetes-secret-yaml:419
+
+# slack-webhook-url: Placeholder Slack webhook address.
+6b9b0d20bab08a4b519d55253ffb68e1fea34c6b:argo-cd/apps/alertmanager-config.yaml:slack-webhook-url:24
+8e2b2697566d4664950c4e382f9be8543f15bdb2:argo-cd/apps/alertmanager-config.yaml:slack-webhook-url:24
