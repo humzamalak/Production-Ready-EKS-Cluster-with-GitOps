@@ -218,3 +218,19 @@ cost-reports/
 # Development tools
 .terraform-docs.yml
 .pre-commit-config.yaml
+# keys and secret files: never commit (see SECURITY.md)
+.env
+*.env
+.env.*
+!env.example
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa*
+id_ed25519*
+secrets.json
+*.secret
